@@ -1,0 +1,3 @@
+[submodule "library/argumaxima-arch"]
+	path = library/argumaxima-arch
+	url = https://github.com/becesha/argumaxima-arch.git

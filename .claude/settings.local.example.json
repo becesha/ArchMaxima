@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//ABSOLUTE/PATH/TO/YOUR/WIKI/**)"
+    ],
+    "deny": [
+      "Edit(//ABSOLUTE/PATH/TO/YOUR/WIKI/**)"
+    ]
+  },
+  "sandbox": {
+    "filesystem": {
+      "denyWrite": [
+        "/ABSOLUTE/PATH/TO/YOUR/WIKI"
+      ]
+    }
+  }
+}

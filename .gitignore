@@ -1,0 +1,36 @@
+# private folders: only their READMEs are tracked
+inbox/*
+!inbox/README.md
+!inbox/README.ru.md
+data/*
+!data/README.md
+!data/README.ru.md
+outbox/*
+!outbox/README.md
+!outbox/README.ru.md
+
+# personal Claude Code settings (paths to the wiki, hooks)
+.claude/settings.local.json
+CLAUDE.local.md
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# os and editors
+.DS_Store
+*.swp
+
+# Stubs the Claude Code sandbox mounts over protected names (seen 2026-12-04,
+# argumaxima M1b); they never exist on the host. .gitmodules is tracked, so it is not listed.
+.mcp.json
+.gitconfig
+.bashrc
+.bash_profile
+.profile
+.zshrc
+.zprofile
+.ripgreprc
+.idea
+.vscode
