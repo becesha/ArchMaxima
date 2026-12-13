@@ -131,6 +131,10 @@ git diff v2.1.4 <next-tag>  # what changed in the library
 git merge <next-tag>        # bring it into your copy, your edits stay
 ```
 
+## Where this could go
+
+The most realistic future for this repository is an open library of AI architectures, where other people add their own. I have postponed it on purpose. An architecture brings its own `.claude/` folder with hooks and settings, so anyone who opens it in Claude Code runs someone else's code, and every contribution would need a full security review. For now the library stays personal. If you have built an architecture you want to share, open an issue with a link to it. When there are enough, they will go into a separate list of links, each with a review card like the ones in [intake/](intake/).
+
 ## How this repository is published
 
 I work in private repositories. This public copy is a one-way export: tagged versions are copied here through a whitelist, checked for personal data, and committed with a fresh history. Issues and pull requests are welcome as ideas; changes are made in the private repository and arrive with the next release ([CONTRIBUTING.md](CONTRIBUTING.md)).
