@@ -1,8 +1,8 @@
 # Glossary · Глоссарий
 
-One table for both languages. Russian mirrors use the Russian term from here; on first use in a file the English term follows in brackets. Terms marked "keep" stay in English in Russian text.
+One table for both languages, used when a file or a public README is translated into Russian: take the Russian term from here; on first use the English term follows in brackets. Terms marked "keep" stay in English in Russian text.
 
-Одна таблица для обоих языков. Русские зеркала берут русский термин отсюда; при первом появлении в файле английский термин идет в скобках. Термины с пометкой «keep» в русском тексте остаются по-английски.
+Одна таблица для обоих языков, для перевода файла или публичного README на русский: русский термин берется отсюда; при первом появлении в файле английский термин идет в скобках. Термины с пометкой «keep» в русском тексте остаются по-английски.
 
 | English | Русский | Meaning · Смысл |
 |---|---|---|
@@ -22,7 +22,6 @@ One table for both languages. Russian mirrors use the Russian term from here; on
 | intake | оценка чужого | evaluation of other people's work, `intake/` · оценка чужих работ, `intake/` |
 | knowledge packet | пакет знаний | raw material for Max's wiki, `outbox/` · сырье для вики Max, `outbox/` |
 | library | библиотека | finished architectures as submodules, `library/` · готовые архитектуры как submodule, `library/` |
-| mirror | зеркало | the Russian `X.ru.md` of an English `X.md` · русский `X.ru.md` английского `X.md` |
 | progressive disclosure | постепенное раскрытие | load details only when needed · подгружать детали только когда нужны |
 | prompt | промт | text given to the model · текст, который получает модель |
 | quarantine container | карантинный контейнер | an isolated container Max starts to try a suspicious tool · изолированный контейнер, который Max запускает, чтобы попробовать подозрительный инструмент |

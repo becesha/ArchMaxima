@@ -23,7 +23,7 @@ Started by Max: a short explanation of the task and "погнали профи".
 | 1. Study and plan | the number of git repositories, asked first (two by default, ADR 0007); study note (official docs, then community, then our bases); plan with stages, the thread for each, acceptance criteria written with Max | Max approves the plan |
 | 2. Project layer | `docs/project/` of the new architecture | Max reads |
 | 3. Threat model | `docs/harness.md`, threat model: each threat with its mechanism | Max approves |
-| 4. Harness | the agent's files, `docs/harness.md`, `docs/acceptance.md`, README with a mermaid diagram, mirrors | Russian summary and Max's "ок" before agent files |
+| 4. Harness | the agent's files, `docs/harness.md`, `docs/acceptance.md`, README with a mermaid diagram | Russian summary and Max's "ок" before agent files |
 | 5. Check | `acceptance-reviewer` (form), a fresh thread (substance) | Max reviews |
 | 6. Version 1 | own repository (the harness; the project stays in its own), tag `v1`, submodule in `library/`, row in `library/README.md` | Max's "да" to the commit |
 
@@ -51,7 +51,7 @@ Started by Max in the hub: "новая версия архитектуры <name
   1. `git -C <working copy> status`: uncommitted changes are committed by Max first.
   2. `git -C library/<name> fetch <working copy> <branch>`, then `git log vN..FETCH_HEAD` and `git diff vN FETCH_HEAD`: what changed in the working copy since its tag. Read the `harness-feedback.md` files and the open `harness-requests/` there; a request's scope says whether the change touches one module or the whole harness.
   3. A table for Max: each commit and each feedback entry, marked "to the library", "stays personal" (`personal:` commits by default) or "drop", with a reason. Max decides.
-  4. In `library/<name>/`: apply what goes to the library (`git cherry-pick`, or rewrite), update mirrors and `docs/`, check as in flow 1, stage 5; commit and tag `vN+1` after Max's "да", then move the submodule pointer in the hub.
+  4. In `library/<name>/`: apply what goes to the library (`git cherry-pick`, or rewrite), update `docs/`, check as in flow 1, stage 5; commit and tag `vN+1` after Max's "да", then move the submodule pointer in the hub.
   5. For Max, host commands in the working copy: `git fetch upstream --tags`, `git merge vN+1`. Git keeps his `personal:` commits; a conflict means the library changed the same lines, and Max resolves it.
 - **Why git and not a deviations file:** commits already say what changed, when and why; a second record would drift from them (principle 4).
 

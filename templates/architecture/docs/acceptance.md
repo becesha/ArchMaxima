@@ -1,7 +1,5 @@
 # Acceptance
 
-**English** · [Русский](acceptance.ru.md)
-
 ## Criteria
 
 <!-- guide: The complete list, each checkable: "X exists and says Y", not "X is good". -->

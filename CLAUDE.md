@@ -17,7 +17,7 @@ You are a thread started by the conductor (this project's main chat) on Max's PC
 | `docs/process.md` | before running a flow |
 | `docs/principles.md` | before adding a mechanism or a rule |
 | `docs/decisions/` | before changing hub structure |
-| `docs/conventions/bilingual.md`, `GLOSSARY.md` | before writing a file for people |
+| `docs/conventions/languages.md`, `GLOSSARY.md` | before writing a file for people or translating one |
 | `knowledge/INDEX.md` | grep by topic, never whole |
 | `library/README.md` | before a new architecture or a rebuild |
 | `intake/` | before reviewing a tool or designing |
@@ -30,7 +30,7 @@ Private, not in git: `inbox/`, `data/`, `outbox/`. Max's wiki is read only: an `
 
 ## Skills and subagents
 
-`new-architecture` (build or rebuild), `close-stage` (before a thread switch or the end of a large stage), `hub-lookup` (what the hub and wiki already know), `inbox-triage`, `intake-review`, `knowledge-packet`, `ru-mirror`. Subagents: `web-researcher` (Sonnet, web and raw data only) and `acceptance-reviewer` (form check). Nothing that needs understanding goes to a subagent.
+`new-architecture` (build or rebuild), `close-stage` (before a thread switch or the end of a large stage), `hub-lookup` (what the hub and wiki already know), `inbox-triage`, `intake-review`, `knowledge-packet`. Subagents: `web-researcher` (Sonnet, web and raw data only) and `acceptance-reviewer` (form check). Nothing that needs understanding goes to a subagent.
 
 ## Rules
 
@@ -42,7 +42,7 @@ Private, not in git: `inbox/`, `data/`, `outbox/`. Max's wiki is read only: an `
 6. **Secrets never in files.** `deny` read rules on secret files are in settings; gitleaks scans staged changes before every commit (`.githooks/pre-commit`, fails closed); never bypass it with `--no-verify`.
 7. **Other people's code is read, not run.** Levels and quarantine are in the `intake-review` skill; every quarantine command you prepare names the source it came from.
 8. **Staged controls.** Never write `.claude/` (denied in settings). Stage the full new file in `data/_setup/claude/`, give a Russian summary and `diff -r .claude data/_setup/claude`; Max installs it (ADR 0005).
-9. **Languages.** Agent files are English, with a Russian summary and Max's "ок" before writing; files for people get a Russian mirror.
+9. **Languages.** Every file is English, for people and agents alike; no Russian mirrors (ADR 0008). Before an agent file is written, Max gets a short Russian summary and says "ок". When Max needs a file in Russian, he asks for a translation or a summary in the chat.
 10. **Personal stays private:** never in queries, URLs or tracked files. No new links between documents or mechanisms that were not agreed.
 
 ## Report to the conductor

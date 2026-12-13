@@ -17,8 +17,7 @@ The delegation message gives two paths: an architecture folder and its `docs/acc
 3. `CLAUDE.md` is under 200 lines and says, for each file it lists, when to read it.
 4. `docs/harness.md` has a threat model: each threat with the mechanism that closes it.
 5. The README has a mermaid diagram, and the files it shows exist.
-6. Every English file for people has a `.ru.md` mirror with a source stamp on line 1.
-7. Nothing personal: no private paths beyond the documented ones, no secrets, no personal data.
+6. Nothing personal: no private paths beyond the documented ones, no secrets, no personal data.
 
 ## Answer
 

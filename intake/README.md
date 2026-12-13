@@ -2,7 +2,7 @@
 
 Other people's projects, skills and pages, evaluated for how useful they are to the architect ([ADR 0004](../docs/decisions/0004-inbox-and-intake.md), flow 3 in [process](../docs/process.md)).
 
-- One card per item: `intake/<slug>.md` from [_template.md](_template.md), with a Russian mirror.
+- One card per item: `intake/<slug>.md` from [_template.md](_template.md).
 - Five criteria, one verdict: `adopt`, `idea`, `reject`, `not-relevant`. A verdict may carry when: ", now" or ", later" with the sign to act.
 - Nothing is installed or run during evaluation. Only Max marks an item as tested or in use.
 

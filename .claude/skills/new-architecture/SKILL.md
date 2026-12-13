@@ -44,7 +44,7 @@ In `docs/harness.md`, section "Threat model": the threats of this topic (fetched
 
 Show a table of contents first: what is always in context (`CLAUDE.md`, under 200 lines, says "speak Russian with Max") and what loads on demand; records and when each is read and written (workspace layout: project records live in `project/`, seeded from `project-seed/`, each naming the harness version from `git describe --tags --dirty`; harness records stay in the harness, and the agent writes only `docs/feedback.md` there, when Max asks); which repository each commit goes to; permissions; mechanisms, each with the risk it closes; the request types and the order for each; 6 to 8 example requests with expected behaviour. Subagents only if the task needs them. Before writing agent files, a Russian summary and Max's "ок".
 
-Write the files, `docs/harness.md`, `docs/acceptance.md` (criteria agreed with Max at planning, plus the paper test), the README with a mermaid diagram that matches the files, and mirrors (`ru-mirror`).
+Write the files, `docs/harness.md`, `docs/acceptance.md` (criteria agreed with Max at planning, plus the paper test), and the README with a mermaid diagram that matches the files.
 
 ## 5. Check
 
@@ -57,11 +57,11 @@ git -C library/<name> add -A
 git -C library/<name> commit -m "<name> v1"
 git -C library/<name> tag v1
 git submodule add ./library/<name> library/<name>
-git add .gitmodules library/<name> library/README.md library/README.ru.md
+git add .gitmodules library/<name> library/README.md
 git commit -m "Library: <name> v1"
 ```
 
-Local file submodules may need `git -c protocol.file.allow=always submodule add ...`. Add the row to `library/README.md` and its mirror; move it out of Candidates. Update `STATE.md`, then offer a knowledge packet.
+Local file submodules may need `git -c protocol.file.allow=always submodule add ...`. Add the row to `library/README.md`; move it out of Candidates. Update `STATE.md`, then offer a knowledge packet.
 
 ## Pitfalls already met
 

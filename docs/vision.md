@@ -23,7 +23,7 @@ ArchMaxima is Max's local hub on his PC. Turning its prepared architectures into
 
 ## Two languages
 
-English is the main language, for a worldwide audience. Russian is a full mirror, for Max to read and check: [docs/conventions/bilingual.md](conventions/bilingual.md).
+Every file is English. Russian is for talking with Max and for his wiki; a Russian version of a file is made on request: [docs/conventions/languages.md](conventions/languages.md).
 
 ## What the hub is not
 

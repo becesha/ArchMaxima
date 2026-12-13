@@ -1,6 +1,6 @@
 # 0003. Language: English first, Russian mirror
 
-Date: 2026-12-04. Status: accepted. Decided by: Max, in the project brief.
+Date: 2026-12-04. Status: replaced by [ADR 0008](0008-english-only.md) on 2026-12-13. Decided by: Max, in the project brief.
 
 ## Context
 
@@ -12,7 +12,7 @@ Max wants an English version for a worldwide audience and a Russian version for 
 - Files for the agent (`CLAUDE.md`, skills, settings, hooks, code) are English only. Before changing them, the architect gives Max a short Russian summary and waits for "ok" (Tone v1, rule 2.11).
 - Mirrors keep the same skeleton, use `GLOSSARY.md` for terms, and carry a hash of their English source on line 1. Stale and missing mirrors are found with the shell commands in the `ru-mirror` skill (the `tools/check_translations.py` script was removed on 2026-12-04, interview round I).
 - Knowledge packets for the wiki are Russian only.
-- Full rules: [docs/conventions/bilingual.md](../conventions/bilingual.md).
+- Full rules were in `docs/conventions/bilingual.md`, removed with ADR 0008.
 
 ## Consequences
 

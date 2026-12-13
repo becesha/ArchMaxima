@@ -23,5 +23,5 @@ Process: `docs/process.md`, flow 2. ADR 0004.
    | duplicate or noise | nothing, say so |
 
 4. **Report** the table to the conductor and stop. Classification needs understanding: the conductor and Max decide.
-5. **After the decision:** write the pages (with mirrors), cards, rows and copies; log one line per item in `inbox/.triage.log`: `YYYY-MM-DD<TAB><item><TAB><destination or "skipped: reason">`.
+5. **After the decision:** write the pages, cards, rows and copies; log one line per item in `inbox/.triage.log`: `YYYY-MM-DD<TAB><item><TAB><destination or "skipped: reason">`.
 6. Never delete or move anything in `inbox/`; Max cleans it.

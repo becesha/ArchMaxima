@@ -25,6 +25,6 @@ Process: `docs/process.md`, flow 3. Template: `intake/_template.md`.
 1. Facts with dates (`web-researcher` for raw collection): created, last commit, open issues, license, what runs on install, network, disk writes, auto-update, permissions it asks for.
 2. The five criteria, each with a source: relevance to building architectures; overlap with the hub; conflict with hub rules; maturity; risk.
 3. Verdict with one or two sentences of reason: `adopt` (a page in `knowledge/`), `idea` (take the design, list the ideas), `reject`, `not-relevant`.
-4. Write `intake/<slug>.md` and its mirror; add a row to `intake/README.md` and its mirror. Leave the "Max" section empty.
+4. Write `intake/<slug>.md`; add a row to `intake/README.md`. Leave the "Max" section empty.
 5. Report to the conductor: a short explanation for Max of what the item is and why the verdict.
 6. Prepare a raw packet for the wiki with `knowledge-packet`, for rejected items too.

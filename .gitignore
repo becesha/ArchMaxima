@@ -1,13 +1,10 @@
 # private folders: only their READMEs are tracked
 inbox/*
 !inbox/README.md
-!inbox/README.ru.md
 data/*
 !data/README.md
-!data/README.ru.md
 outbox/*
 !outbox/README.md
-!outbox/README.ru.md
 
 # personal Claude Code settings (paths to the wiki, hooks)
 .claude/settings.local.json

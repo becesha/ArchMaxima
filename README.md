@@ -137,7 +137,7 @@ The most realistic future for this repository is an open library of AI architect
 
 ## How this repository is published
 
-I work in private repositories. This public copy is a one-way export: tagged versions are copied here through a whitelist, checked for personal data, and committed with a fresh history. Issues and pull requests are welcome as ideas; changes are made in the private repository and arrive with the next release ([CONTRIBUTING.md](CONTRIBUTING.md)).
+I work in private repositories. This public copy is a one-way export: releases are copied here through a whitelist, checked for personal data and committed; the public history started fresh at the first release. Issues and pull requests are welcome as ideas; changes are made in the private repository and arrive with the next release ([CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## License
 

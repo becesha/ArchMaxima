@@ -1,7 +1,5 @@
 # <Architecture name>
 
-**English** · [Русский](README.ru.md)
-
 <!-- guide: One sentence: what this architecture is for. -->
 
 Part of the [ArchMaxima](https://github.com/<owner>/ArchMaxima) library; works on its own.
