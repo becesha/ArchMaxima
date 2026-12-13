@@ -1,6 +1,6 @@
 # ArchMaxima
 
-**English** · [Русский](README.ru.md) · [Українська](README.uk.md)
+**English** · [Українська](README.uk.md) · [русский](README.ru.md)
 
 An AI architecture for building AI architectures, and the library of the architectures it has built.
 

@@ -1,7 +1,7 @@
-<!-- translation-of: README.md sha256: 3650ac4ff88d -->
+<!-- translation-of: README.md sha256: 702b94ae7172 -->
 # ArchMaxima
 
-[English](README.md) · **Русский** · [Українська](README.uk.md)
+[English](README.md) · [Українська](README.uk.md) · **русский**
 
 AI-архитектура для создания AI-архитектур и библиотека архитектур, которые она построила.
 
