@@ -50,6 +50,7 @@ Where to start:
 | [CLAUDE.md](CLAUDE.md), [.claude/](.claude/) | the rules, skills, subagents and settings the working threads follow |
 | [templates/architecture/](templates/architecture/) | what every new architecture starts from |
 | [library/argumaxima-arch](library/) | a real architecture built here, in daily use |
+| [library/publisher-arch](library/) | the publisher that prepares this public copy, built here too |
 
 ## How it works
 
@@ -96,7 +97,7 @@ Changes travel both ways through plain git. A new release is merged into the wor
 | `library/` | published architectures, each a submodule with its own repository | yes, as links |
 | `inbox/`, `data/`, `outbox/` | my finds waiting for triage, private material, notes for my wiki | no, private |
 
-The working records the harness writes are private and not in this copy: `STATE.md`, `docs/checkpoints/`, `docs/plans/`, the conductor's `misses.md` and interview log, and my notes in `data/`. Some texts here name them, and the intake cards also mention `cv-core`, an earlier private architecture. You will see those names, not the files.
+The working records the harness writes are private and not in this copy: `STATE.md`, `docs/checkpoints/`, `docs/plans/`, the conductor's `misses.md` and interview log, and my notes in `data/`. Some texts here name them, and the intake cards also mention `cv-core` and `cv-cowork`, earlier private architectures, my private wiki pages, the research of my private ComfyUI lab and "Tone v1", my private foundation prompt (see the glossary). You will see those names, not the files. The hub texts name the library folders by their private paths, `library/argumaxima` and `library/publisher`; here they are `library/argumaxima-arch` and `library/publisher-arch`.
 
 ## The library
 
@@ -105,6 +106,7 @@ The public library holds only the architectures I chose to publish. Each one is 
 | Architecture | What it is | Repository |
 |---|---|---|
 | `argumaxima-arch` | the harness of ArguMaxima, my space for CV/ML work and learning: an orchestrator and autonomous modules (`cv-lab`, `cpp-lab`) | [becesha/argumaxima-arch](https://github.com/becesha/argumaxima-arch) |
+| `publisher-arch` | prepares public copies of my finished repositories: one-way export from a tag through a whitelist, a scan for private data, and a handoff with the commands I run by hand | [becesha/publisher-arch](https://github.com/becesha/publisher-arch) |
 
 Get the hub with the library:
 

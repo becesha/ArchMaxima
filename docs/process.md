@@ -1,6 +1,6 @@
 # Process
 
-Five flows run in this hub. Version 2, 2026-12-04 (instruction v2). Publishing to GitHub is not a flow here: it belongs to a separate future architecture.
+Five flows run in this hub. Version 2, 2026-12-04 (instruction v2). Publishing to GitHub is not a flow here: it belongs to the publisher architecture (`library/publisher`, ADR 0010).
 
 ## Who works
 

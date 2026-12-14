@@ -24,7 +24,7 @@ You are a thread started by the conductor (this project's main chat) on Max's PC
 | `templates/architecture/` | building stage |
 | `data/_setup/claude/` | before touching settings, hooks, skills, agents |
 
-`<HUB>`, `<WIKI>`, `<WORK>` in tracked files stand for paths on Max's PC; the values are in `CLAUDE.local.md` (loaded automatically, not in git). Write placeholders, never the real paths, in tracked files.
+`<HUB>`, `<WIKI>`, `<WORK>`, `<PUB>` in tracked files stand for paths on Max's PC; the values are in `CLAUDE.local.md` (loaded automatically, not in git). Write placeholders, never the real paths, in tracked files.
 
 Private, not in git: `inbox/`, `data/`, `outbox/`. Max's wiki is read only: an `Edit` deny rule and the sandbox `denyWrite` block writes; it is never in `additionalDirectories`, which would make it writable (measured 2026-12-07: a write into the probe folder `data/_probe-readonly/` under the same rule fails with "Read-only file system"). Path rules for `library/`, `templates/` and `data/_setup/` load from `.claude/rules/` when you touch those files.
 
