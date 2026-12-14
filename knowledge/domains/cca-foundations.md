@@ -1,6 +1,6 @@
 # The five CCA-F domains as a harness checklist
 
-Checked against documentation: 2026-12-04. Sources: the domain and task titles of the Claude Certified Architect, Foundations exam are retold from Max's study notes (before 2026-10), not copied from the official exam guide; the questions are Max's own, and no exam questions are included [Max]; current Claude Code documentation [doc]; ArguMaxima's comparison of the notes with the documentation, 2026-12-04 [Max]. The approaches in the notes hold; product syntax in them is partly outdated (table at the end).
+Checked against documentation: 2026-12-04. Sources: the structure (five domains and their tasks) is that of the official exam guide of the Claude Certified Architect, Foundations exam (Anthropic); the titles here are retold from Max's study notes on it (before 2026-10), not copied from the guide; the questions are Max's own, and no exam questions are included [Max]; current Claude Code documentation [doc]; ArguMaxima's comparison of the notes with the documentation, 2026-12-04 [Max]. The approaches in the notes hold; product syntax in them is partly outdated (table at the end).
 
 Use: at stage 1 and stage 3 of a new architecture, go through the questions. A question with no answer in the design is either an open question or a deliberate "not needed yet", written down.
 

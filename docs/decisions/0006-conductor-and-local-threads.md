@@ -12,7 +12,7 @@ Two platform facts shape the setup [doc: code.claude.com/docs/en/claude-projects
 
 - The project's main chat is the conductor. Its rules are the project instructions; their source with history is `prompts/architect-instruction/instruction-v3.md`. After Max's "да", the main chat applies changes to the settings.
 - The hub's `CLAUDE.md` holds the rules for threads. The two layers do not repeat each other.
-- Every thread runs on Max's PC through Remote Control, so the deny rules and the `vault-guard` hook apply. Its brief carries whatever it needs from project memory.
+- Every thread runs on Max's PC through Remote Control, so the deny rules and the sandbox apply (the `vault-guard` hook named here first was replaced on 2026-12-07 by an `Edit` deny rule plus the sandbox, see `CLAUDE.md`). Its brief carries whatever it needs from project memory.
 - Threads are proposed and start only after Max's go-ahead; the plan names them in advance.
 - Light work (web search, raw data) goes to a Sonnet subagent; anything that needs understanding stays with the conductor or a thread.
 

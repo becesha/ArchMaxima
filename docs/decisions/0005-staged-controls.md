@@ -4,7 +4,7 @@ Date: 2026-12-04. Status: accepted. Decided by: Max, in the project thread.
 
 ## Context
 
-The hub enforces its most important rules by structure, not by sentences (principle 8 of v1, principle 3 "Structure over requests" of v2): denied commands in `.claude/settings.json`, the `vault-guard` hook that keeps Max's wiki read only, skills that fix how each flow runs. While building step 2, the remote file tools refused to write into `.claude/`, and Max applied the files himself with one command [measurement: `device_commit_files` rejected `.claude/settings.json`, 2026-12-04]. Max asked whether this is a general protection or something of ours, and asked to make it an explicit, named rule of the project [Max].
+The hub enforces its most important rules by structure, not by sentences (principle 8 of v1, principle 3 "Structure over requests" of v2): denied commands in `.claude/settings.json`, the rule that keeps Max's wiki read only (then the `vault-guard` hook; since 2026-12-07 an `Edit` deny rule plus the sandbox, see `CLAUDE.md`), skills that fix how each flow runs. While building step 2, the remote file tools refused to write into `.claude/`, and Max applied the files himself with one command [measurement: `device_commit_files` rejected `.claude/settings.json`, 2026-12-04]. Max asked whether this is a general protection or something of ours, and asked to make it an explicit, named rule of the project [Max].
 
 The reason behind the protection is general: a rule the constrained agent can rewrite is only a request. If the architect could edit its own permissions or remove its own hook, the guarantees of that principle would hold only as long as the agent chose to keep them *(interpretation)*.
 

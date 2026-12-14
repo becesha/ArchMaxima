@@ -18,7 +18,7 @@ Process: `docs/process.md`, flow 2. ADR 0004.
    |---|---|
    | official documentation or paper | a page in `knowledge/` with source and date |
    | someone else's project, skill or page | `intake/` card through `intake-review` |
-   | Max's own past work or idea | a row in `library/README.md`, Candidates |
+   | Max's own past work or idea | a row in the Candidates section of the hub's `library/README.md` (the public copy leaves it out) |
    | personal material for a topic | `data/<topic>/` (copy; keep the original) |
    | duplicate or noise | nothing, say so |
 

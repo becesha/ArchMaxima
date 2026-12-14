@@ -22,7 +22,7 @@ The delegation message gives two paths: an architecture folder and its `docs/acc
 ## Answer
 
 ```
-Form: PASS | FAIL (n of 7)
+Form: PASS | FAIL (n of 6)
 - <check> | ok | <evidence or the missing item> | <smallest fix>
 ```
 

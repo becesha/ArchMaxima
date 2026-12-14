@@ -61,7 +61,7 @@ git add .gitmodules library/<name> library/README.md
 git commit -m "Library: <name> v1"
 ```
 
-Local file submodules may need `git -c protocol.file.allow=always submodule add ...`. Add the row to `library/README.md`; move it out of Candidates. Update `STATE.md`, then offer a knowledge packet.
+Local file submodules may need `git -c protocol.file.allow=always submodule add ...`. Add the row to `library/README.md`; move it out of the Candidates section (hub copy only; the public README leaves it out). Update `STATE.md`, then offer a knowledge packet.
 
 ## Pitfalls already met
 

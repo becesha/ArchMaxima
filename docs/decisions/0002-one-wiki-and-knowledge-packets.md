@@ -9,7 +9,7 @@ Max already has a working LLM wiki built on Karpathy's pattern at `<WIKI>/`, wit
 ## Decision
 
 - Max's wiki is the one main wiki. Only its own architecture writes to it [Max].
-- ArchMaxima reads the wiki and never writes there [Max]. A `PreToolUse` hook (`.claude/hooks/vault-guard.py`) blocks writes; the rule is not left to a sentence in a prompt.
+- ArchMaxima reads the wiki and never writes there [Max]. Structure blocks writes; the rule is not left to a sentence in a prompt. Status 2026-12-14: the first mechanism, a `PreToolUse` hook (`vault-guard`), was replaced on 2026-12-07 by an `Edit` deny rule on the wiki path plus the sandbox: the wiki is never a working folder, so sandboxed commands cannot write it (`CLAUDE.md`, section Map).
 - The hub's job is to write good raw material for the wiki. At the end of a large or long stage the architect proposes a knowledge packet; Max decides [Max]. This is an optional step between commits, because every commit is knowledge too [Max].
 - A packet goes to `outbox/YYYY-MM-DD-<topic>/` in the format the wiki accepts for session records (`raw/library/own/`), in Russian, with a summary of the stage's commits. The architect ends with "Knowledge ready: <paths>", and Max hands the paths to the wiki agent [Max].
 - The hub keeps its own `knowledge/` for curated, public AI engineering material (documentation, papers, domains, patterns). It is the hub's reference shelf, not a second wiki: no synthesis of Max's personal notes goes there.

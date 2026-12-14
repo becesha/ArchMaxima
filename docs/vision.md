@@ -21,6 +21,8 @@ The bar for an architecture: something that looks like a commercial product, not
 
 ArchMaxima is Max's local hub on his PC. Turning its prepared architectures into a public GitHub hub is a separate future architecture, built with the conductor's help.
 
+Status 2026-12-14: superseded by ADR 0009 and ADR 0010. The hub is public since 2026-12-13; releases are prepared by the publisher architecture (`library/publisher`, public name `publisher-arch`).
+
 ## Two languages
 
 Every file is English. Russian is for talking with Max and for his wiki; a Russian version of a file is made on request: [docs/conventions/languages.md](conventions/languages.md).

@@ -5,6 +5,7 @@ Other people's projects, skills and pages, evaluated for how useful they are to 
 - One card per item: `intake/<slug>.md` from [_template.md](_template.md).
 - Five criteria, one verdict: `adopt`, `idea`, `reject`, `not-relevant`. A verdict may carry when: ", now" or ", later" with the sign to act.
 - Nothing is installed or run during evaluation. Only Max marks an item as tested or in use.
+- Labels in cards such as "brick 1.5", "stage B5", "T1", "Q7" or "threat T11" refer to Max's CV plan (`docs/plans/cv-architectures.md`) and `library/cv-core`, which are history.
 
 ## Cards
 

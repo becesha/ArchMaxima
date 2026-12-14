@@ -42,7 +42,7 @@ What exists now, with absolute paths; for an intake review, the verdict and its 
 
 - Max's words verbatim, never paraphrased. Self-contained: absolute paths, a source on every claim, interpretation marked `*(толкование)*`, claims resting on your own account marked *(по рассказу агента)*.
 - Nothing private from `data/` unless Max asks.
-- Never write into the wiki or run its ingest; settings and a hook block it anyway.
+- Never write into the wiki or run its ingest; settings and the sandbox block it anyway.
 
 ## Handover
 

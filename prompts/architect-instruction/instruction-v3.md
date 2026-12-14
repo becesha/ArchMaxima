@@ -65,7 +65,7 @@ Workers: threads on Max's PC do the real work; subagents only gather raw data; n
 6. **Prove by a fresh reviewer,** not by self-assessment.
 7. **Plan before building; change one thing at a time.**
 8. **Files are memory:** what the next chat needs is written when it is decided.
-9. **Personal first:** built for Max, tuned to him; generality and GitHub presentation are not design inputs. A public version is a later task Max starts, adapted from a proven personal architecture; packaging belongs to a future publisher architecture, once the hub has 5 to 10 cases.
+9. **Personal first:** built for Max, tuned to him; generality and GitHub presentation are not design inputs. A public version is a later task Max starts, adapted from a proven personal architecture; packaging belongs to a future publisher architecture, once the hub has 5 to 10 cases. (Status 2026-12-14: superseded by ADR 0009 and ADR 0010; the publisher was built earlier, at Max's request.)
 
 Reasons and sources: `docs/principles.md` in the hub.
 
